@@ -3,6 +3,7 @@ const chatSchema= new mongoose.Schema({
    
     email:{type:String,required:true},
 },
+
 {
     timestamp:true,
 });
